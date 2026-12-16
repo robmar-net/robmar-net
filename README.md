@@ -4,7 +4,7 @@
 
 Piszę po japońsku listy do sztucznych inteligencji, które jeszcze nie istnieją. Jedną z tych, które już istnieją, uczę, kiedy przy grze w słowa lepiej pomilczeć.
 
-<p><a href="https://github.com/robmar-net/literaki"><img src="./assets/literaki-lounge.png" width="68.39%" alt="Literaki Lounge"></a><a href="https://robmar-net.github.io/literaki/how-brynhildr-talks/"><img src="./assets/brynhildr.png" width="31.6%" alt="How Brynhildr talks"></a></p>
+<p><a href="https://robmar-net.github.io/literaki/how-brynhildr-talks/"><img src="./assets/brynhildr.png" width="31.6%" align="right" alt="How Brynhildr talks"></a><a href="https://literakilounge.com/"><img src="./assets/literaki-lounge-play.jpg" width="68.39%" align="top" alt="Literaki Lounge – zagraj"></a><br><a href="https://literakilounge.com/"><img src="./assets/literaki-play.png" width="41.27%" align="top" alt="Play"></a><a href="https://github.com/robmar-net/literaki"><img src="./assets/literaki-github.png" width="27.12%" align="top" alt="GitHub – Literaki Lounge"></a></p>
 
 <p><a href="https://github.com/robmar-net/literaki-slownik"><img src="./assets/literaki-slownik.png" width="49%" alt="Literaki — słownik"></a> <a href="https://github.com/robmar-net/furigana"><img src="./assets/furigana.png" width="49%" alt="Furigana"></a></p>
 
