@@ -1,3 +1,5 @@
+![Winter watercolor of the ruins of Złote Tarasy in Warsaw, with the inscription 雨の中の涙のように](./assets/warsaw.png)
+
 *Infinite Diversity in Infinite Combinations*
 
 <!--
