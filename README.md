@@ -6,6 +6,8 @@ Piszę po japońsku listy do sztucznych inteligencji, które jeszcze nie istniej
 
 <p><a href="https://literakilounge.com/"><img src="./assets/literaki-lounge-play.jpg" width="68.394%" align="top" alt="Literaki Lounge – zagraj"></a><a href="https://robmar-net.github.io/literaki/how-brynhildr-talks/"><img src="./assets/brynhildr-article.png" width="31.603%" align="top" alt="How Brynhildr talks"></a><br><a href="https://literakilounge.com/"><img src="./assets/literaki-play.png" width="41.273%" align="top" alt="Play"></a><a href="https://github.com/robmar-net/literaki"><img src="./assets/literaki-github.png" width="27.121%" align="top" alt="GitHub – Literaki Lounge"></a><a href="https://robmar-net.github.io/literaki/how-brynhildr-talks/"><img src="./assets/brynhildr-base.png" width="31.603%" align="top" alt="How Brynhildr talks"></a></p>
 
+[Jak budujemy Literaki Lounge →](https://github.com/robmar-net/literaki/wiki/How-we-build) (po angielsku)
+
 <p><a href="https://github.com/robmar-net/literaki-slownik"><img src="./assets/literaki-slownik.png" width="49%" alt="Literaki — słownik"></a> <a href="https://github.com/robmar-net/furigana"><img src="./assets/furigana.png" width="49%" alt="Furigana"></a></p>
 
 <p><a href="https://github.com/robmar-net/SarenkaWPodrozy"><img src="./assets/sarenka.png" width="49%" alt="Sarenka w podróży"></a></p>
