@@ -1,8 +1,8 @@
 ![Winter watercolor of the ruins of Złote Tarasy in Warsaw, with the inscription 雨の中の涙のように](./assets/warsaw.png)
 
-*Infinite Diversity in Infinite Combinations*
+*Nieskończona różnorodność w nieskończonych kombinacjach.*
 
-I’m a software architect based in Warsaw. I build word games and tools for reading and writing Japanese. These days, I’m exploring what makes an AI player good company at the table.
+Piszę po japońsku listy do sztucznych inteligencji, które jeszcze nie istnieją. Jedną z tych, które już istnieją, uczę, kiedy przy grze w słowa lepiej pomilczeć.
 
 <p><a href="https://github.com/robmar-net/literaki"><img src="./assets/literaki-lounge.png" width="68.39%" alt="Literaki Lounge"></a><a href="https://robmar-net.github.io/literaki/how-brynhildr-talks/"><img src="./assets/brynhildr.png" width="31.6%" alt="How Brynhildr talks"></a></p>
 
