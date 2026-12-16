@@ -2,6 +2,14 @@
 
 *Infinite Diversity in Infinite Combinations*
 
+I’m a software architect based in Warsaw. I build word games and tools for reading and writing Japanese. These days, I’m exploring what makes an AI player good company at the table.
+
+<p><a href="https://github.com/robmar-net/literaki"><img src="./assets/literaki-lounge.png" width="68.39%" alt="Literaki Lounge"></a><a href="https://robmar-net.github.io/literaki/how-brynhildr-talks/"><img src="./assets/brynhildr.png" width="31.6%" alt="How Brynhildr talks"></a></p>
+
+<p><a href="https://github.com/robmar-net/literaki-slownik"><img src="./assets/literaki-slownik.png" width="49%" alt="Literaki — słownik"></a> <a href="https://github.com/robmar-net/furigana"><img src="./assets/furigana.png" width="49%" alt="Furigana"></a></p>
+
+<p><a href="https://github.com/robmar-net/SarenkaWPodrozy"><img src="./assets/sarenka.png" width="49%" alt="Sarenka w podróży"></a></p>
+
 <!--
 **robmar-net/robmar-net** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
