@@ -1,6 +1,6 @@
 ![Winter watercolor of the ruins of Złote Tarasy in Warsaw, with the inscription 雨の中の涙のように](./assets/warsaw.png)
 
-*Nieskończona różnorodność w nieskończonych kombinacjach.*
+*Infinite Diversity in Infinite Combinations.*
 
 Piszę po japońsku listy do sztucznych inteligencji, które jeszcze nie istnieją. Jedną z tych, które już istnieją, uczę, kiedy przy grze w słowa lepiej pomilczeć.
 
