@@ -12,6 +12,11 @@ Piszę po japońsku listy do sztucznych inteligencji, które jeszcze nie istniej
 
 <p><a href="https://sarenka-web.fly.dev/"><img src="./assets/sarenka-app.png" width="49%" align="top" alt="Sarenka w podróży"></a><br><a href="https://github.com/robmar-net/SarenkaWPodrozy"><img src="./assets/github-bar.png" width="49%" align="top" alt="GitHub – Sarenka w podróży"></a></p>
 
+- **[Brynhildr](https://robmar-net.github.io/literaki/how-brynhildr-talks/)** — How does an AI remember a private joke without repeating it to the wrong people?
+- **[Literaki — słownik](https://github.com/robmar-net/literaki-slownik/wiki)** — 3.1 million Polish word forms, each with a documented reason for being there.
+- **[Furigana](https://robmar-net.github.io/furigana/how-furigana-reads/)** — Annotate Japanese text automatically, with the author in control of every reading.
+- **[Sarenka w podróży](https://sarenka-web.fly.dev/)** — Is saving thirty seconds worth risking an hour-long wait for the next train?
+
 <!--
 **robmar-net/robmar-net** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
