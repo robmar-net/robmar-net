@@ -8,7 +8,7 @@ Piszę po japońsku listy do sztucznych inteligencji, które jeszcze nie istniej
 
 [How we build Literaki Lounge →](https://github.com/robmar-net/literaki/wiki/How-we-build)
 
-<p><a href="https://github.com/robmar-net/literaki-slownik"><img src="./assets/literaki-slownik.png" width="49%" alt="Literaki — słownik"></a> <a href="https://github.com/robmar-net/furigana"><img src="./assets/furigana.png" width="49%" alt="Furigana"></a></p>
+<p><a href="https://github.com/robmar-net/literaki-slownik"><img src="./assets/literaki-slownik-top.png" width="49%" align="top" alt="Literaki — słownik"></a> <a href="https://robmar-net.github.io/furigana/how-furigana-reads/"><img src="./assets/furigana-article.png" width="49%" align="top" alt="How Furigana reads"></a><br><a href="https://github.com/robmar-net/literaki-slownik"><img src="./assets/literaki-slownik-base.png" width="49%" align="top" alt="Literaki — słownik"></a> <a href="https://github.com/robmar-net/furigana"><img src="./assets/furigana-github.png" width="49%" align="top" alt="GitHub – Furigana"></a></p>
 
 <p><a href="https://github.com/robmar-net/SarenkaWPodrozy"><img src="./assets/sarenka.png" width="49%" alt="Sarenka w podróży"></a></p>
 
