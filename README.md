@@ -14,6 +14,8 @@ Piszę po japońsku listy do sztucznych inteligencji, które jeszcze nie istniej
 
 <p><a href="https://robmar-net.github.io/literaki/how-our-gateway-keeps-quiet/"><img src="./assets/llm-gateway-article.png" width="49%" align="top" alt="LLM Gateway: Why did a backup AI model blurt out its own tiles in five different personas?"></a> <a href="https://sarenka-web.fly.dev/"><img src="./assets/sarenka-app.png" width="49%" align="top" alt="Sarenka w podróży: Is saving thirty seconds worth risking an hour-long wait for the next train?"></a><br><a href="https://robmar-net.github.io/literaki/how-our-gateway-keeps-quiet/"><img src="./assets/llm-gateway-base.png" width="49%" align="top" alt="How our gateway keeps quiet"></a> <a href="https://github.com/robmar-net/SarenkaWPodrozy"><img src="./assets/github-bar.png" width="49%" align="top" alt="GitHub – Sarenka w podróży"></a></p>
 
+<p align="center"><a href="https://robmar-net.github.io/maister/how-our-research-assistant-uses-brackets/"><img src="./assets/research-article.png" width="49%" align="top" alt="Research assistant. Why could our AI finish a report with ten references checked and get stuck with 227?"></a><br><a href="https://robmar-net.github.io/maister/how-our-research-assistant-uses-brackets/"><img src="./assets/llm-gateway-base.png" width="49%" align="top" alt="How our research assistant uses brackets"></a></p>
+
 <!--
 **robmar-net/robmar-net** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
